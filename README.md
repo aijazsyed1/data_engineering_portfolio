@@ -10,7 +10,7 @@ I am a Data Engineer with 2+ years of hands-on experience bridging the gap betwe
 * 🌱 **Currently studying:** M.Sc. Automation and Robotics at Technical University Dortmund.
 * ☁️ **Data Stack:** Databricks, Apache Spark, Delta Lake, Snowflake, and Microsoft Fabric.
 * 🤖 **MLOps & DevOps:** MLflow, Terraform, Docker, Databricks Asset Bundles (DAB), and CI/CD.
-* 📫 **How to reach me:** aijazali.syed@outlook.com
+* 📫 **How to reach me:** lakyari.aijaz@gmail.com
 
 ---
 
@@ -24,13 +24,9 @@ I actively maintain industry-standard certifications to back up my hands-on expe
 
 ## 🛠️ Featured Projects
 
-### 1. [Databricks Energy Forecasting Pipeline](Link-to-your-repo)
-* **What it is:** A production-style forecasting pipeline leveraging MLflow, Delta Lake, and Databricks Asset Bundles. 
-* **Tech Stack:** Spark Declarative Pipelines, XGBoost, Prophet, Unity Catalog, REST API Model Serving.
+### 1. [Databricks Energy Forecasting Pipeline](https://github.com/aijazsyed1/databricks-energy-forecasting)
+* **What it is:** Developed a Databricks-based energy forecasting pipeline with DLT, MLflow, and Unity Catalog, deployed via Databricks Asset Bundles with fully automated dev workflow execution.*
 
-### 2. [End-to-End Medallion Architecture](Link-to-your-repo)
-* **What it is:** A scalable data engineering pipeline built on the Medallion architecture.
-* **Tech Stack:** ADLS, Databricks Workflows, Serverless Compute, Python.
 
 ---
 *Curious by nature, with a continuous learning mindset and a strong interest in understanding systems end-to-end.* 
